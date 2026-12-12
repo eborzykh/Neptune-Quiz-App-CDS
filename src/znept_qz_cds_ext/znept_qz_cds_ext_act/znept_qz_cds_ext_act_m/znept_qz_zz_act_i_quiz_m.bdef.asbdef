@@ -1,0 +1,9 @@
+extension implementation in class zbp_nept_qz_zz_act_i_quiz_m unique;
+
+extend behavior for Question
+{
+
+  action ( features : instance ) activitySetCorrect;
+  action ( features : instance ) activitySetIncorrect;
+
+}

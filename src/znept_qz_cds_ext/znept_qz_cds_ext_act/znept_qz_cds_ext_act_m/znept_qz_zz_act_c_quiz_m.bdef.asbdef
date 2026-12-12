@@ -1,0 +1,9 @@
+extension for projection;
+
+extend behavior for Question
+{
+
+  use action activitySetCorrect;
+  use action activitySetIncorrect;
+
+}

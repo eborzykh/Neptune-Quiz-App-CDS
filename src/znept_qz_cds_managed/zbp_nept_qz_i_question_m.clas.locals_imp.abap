@@ -35,6 +35,7 @@ CLASS lhc_question DEFINITION INHERITING FROM cl_abap_behavior_handler
 
     METHODS get_instance_authorizations FOR INSTANCE AUTHORIZATION
       keys REQUEST requested_authorizations FOR question RESULT result.
+
     METHODS get_global_authorizations FOR GLOBAL AUTHORIZATION
       IMPORTING REQUEST requested_authorizations FOR question RESULT result.
 

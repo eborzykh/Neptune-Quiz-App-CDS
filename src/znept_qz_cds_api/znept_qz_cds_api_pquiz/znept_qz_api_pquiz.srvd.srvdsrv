@@ -1,6 +1,8 @@
 @EndUserText.label: 'Neptune Quiz App (CDS API)'
+@ObjectModel.leadingEntity.name: 'ZNEPT_QZ_A_PQUIZ'
+@AbapCatalog.extensibility.extensible: true
 define service ZNEPT_QZ_API_PQUIZ {
-  expose ZNEPT_QZ_A_PQUIZ as Quiz;
+  expose ZNEPT_QZ_A_PQUIZ     as Quiz;
   expose ZNEPT_QZ_A_PQUESTION as Question;
-  expose ZNEPT_QZ_A_PVARIANT as Variant;
+  expose ZNEPT_QZ_A_PVARIANT  as Variant;
 }
