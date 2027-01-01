@@ -61,7 +61,7 @@ define root view entity ZNEPT_QZ_I_USAGE
       @EndUserText.label: 'Improved'
       @EndUserText.quickInfo: 'Number of questions with improved result'
       _R_Progress_Improved.Progress                                                           as Improved,
-
+ 
       @EndUserText.label: 'Unanswered'
       @EndUserText.quickInfo: 'Number of unanswered questions'
       _R_Progress_Unanswered.Progress                                                         as Unanswered,
@@ -76,12 +76,14 @@ define root view entity ZNEPT_QZ_I_USAGE
 
       @EndUserText.label: 'Days of Use'
       @EndUserText.quickInfo: 'Number of days between first and last used date'
-      DATS_DAYS_BETWEEN($projection.FirstOn, $projection.LastOn)                              as UseDays,
+      dats_days_between($projection.FirstOn, $projection.LastOn)                              as UseDays,
 
       @EndUserText.label: 'Days from Last Use'
       @EndUserText.quickInfo:'Days from Last Use'
-      DATS_DAYS_BETWEEN($projection.LastOn, $session.user_date)                               as LastOnDays,
+      dats_days_between($projection.LastOn, $session.user_date)                               as LastOnDays,
 
+      @EndUserText.label: 'Percentage'
+      @EndUserText.quickInfo:'Percentage of Progress'
       cast( round ( $projection.Progress / $projection.Total * 100, 0 ) as abap.dec( 5, 2 ) ) as Percentage,
       cast( round ( $projection.Total / 100 * 80, 0 ) as abap.dec( 5, 2 ) )                   as ToleranceLowValue,
       1                                                                                       as DeviationLowValue,

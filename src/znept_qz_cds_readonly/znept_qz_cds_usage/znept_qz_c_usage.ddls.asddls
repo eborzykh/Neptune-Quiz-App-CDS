@@ -15,11 +15,13 @@ define root view entity ZNEPT_QZ_C_USAGE
           TestId,
           UploadOn,
           UploadAt,
-
+ 
           Description,
 
           Total,
           Progress,
+          
+          Percentage,
 
           Progress as Progress_Percent,
           Progress as Progress_Number,

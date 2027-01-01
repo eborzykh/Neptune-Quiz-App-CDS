@@ -150,7 +150,7 @@ annotate entity ZNEPT_QZ_C_USAGE with
 
   @UI: { lineItem: [ { exclude: true } ],
          fieldGroup: [ { qualifier: 'totalGroup', position: 140 } ] }
-  Improved;
+  Improved; 
 
   @UI: { lineItem: [ { exclude: true } ],
          fieldGroup: [ { qualifier: 'totalGroup', position: 150 } ] }
@@ -159,6 +159,10 @@ annotate entity ZNEPT_QZ_C_USAGE with
   @UI: { lineItem: [ { exclude: true } ],
          fieldGroup: [ { qualifier: 'totalGroup', position: 160 } ] }
   Total;
+
+  @UI: { lineItem: [ { exclude: true } ],
+         fieldGroup: [ { qualifier: 'totalGroup', position: 170, exclude: true } ] }  
+  Percentage;
 
   @UI: { lineItem: [ { exclude: true } ],
          fieldGroup: [ { qualifier: 'datesGroup', position: 110 } ] }
